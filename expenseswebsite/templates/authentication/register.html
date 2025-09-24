@@ -1,0 +1,53 @@
+{% extends 'base_auth.html' %}
+
+{% block content %}
+
+<div class="row">
+    <div class="col-md-4"></div>
+    <div class="col-md-4">
+        <div class="card mt-5">
+            <div class="card-title">
+                <h4>Register for a free account</h4>
+
+
+<div class="card-body"></div>
+                <form action="" method="post">
+                    <div class="form-group">
+                        <input
+                         type="email" 
+                         name="email" 
+                         placeholder="email"
+                         id="emailfield" 
+                         class="form-conrol form-control-sm"">
+                        </div>
+                    <div class="form-group">
+                        <input
+                         type="text" 
+                         name="username" 
+                         placeholder="username"
+                         id="usernamefield" 
+                         class="form-conrol form-control-sm">
+                        </div>
+                    <div class="form-group">
+                        <input
+                         type="password" 
+                         name="password" 
+                         id="passwordfield" 
+                         placeholder="password"
+                         class="form-conrol form-control-sm">
+
+
+                         
+                        </div>
+                        <small class="float-right">SHOW</small>
+                  <input type="submit" value="Register" class="btn btn-block btn-primary">
+                  
+                </form>
+            </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4"></div>
+</div>
+
+{% endblock content %}
